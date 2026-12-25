@@ -33,7 +33,7 @@
 <br clear="left">
 
 <h3>💻 About Me</h3>
-<p>I build tools for Reddit, Windows and the web, mostly in TypeScript.</p>
+<p>I build tools that make things easier to use.</p>
 <p>For Reddit, I developed <a href="https://developers.reddit.com/apps/squared-it">squared-it</a>, an app that lets people write posts and replies with real math formulas, and <a href="https://reddact.it/">Reddact.it</a>, a Chrome extension that hides usernames while moderators review posts, so they judge what was posted, not who posted it.</p>
 <p>I also developed <a href="https://pic.sy/">PicSy</a>, a desktop app that finds your photos when you describe them and runs on your own computer, and YouTube Caption Search, a Chrome extension that searches a video's captions and jumps to the moment a word is said.</p>
 <p>My latest release is <a href="https://github.com/viksra/streamdeck-movemore">Move More for Stream Deck</a>. It lets you select several keys at once and move them together: around a page, to another page, or into a folder. It backs up your whole profile first, so every change can be undone.</p>
