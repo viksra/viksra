@@ -21,7 +21,7 @@
 <a href="https://x.com/viksra"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/twitter-x.svg" alt="X" height="32"></a>
 <a href="https://www.reddit.com/u/viksra"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/reddit.svg" alt="Reddit" height="32"></a></p>
 
-<h3>✨ Fun Facts</h3>
+<h3>👉 Fun Facts</h3>
 <ul>
 <li>I taught Reddit to write math: squared-it turns x^2 into x².</li>
 <li>I made Reddact.it so Reddit moderators can't play favorites.</li>
